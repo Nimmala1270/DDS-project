@@ -1,9 +1,9 @@
 #include <stdio.h>
 #include <string.h>
 
-#define MAX 5   // maximum employees
+#define MAX 5   
 
-// structure for employee
+
 struct Employee {
     int id;
     char name[50];
@@ -12,7 +12,7 @@ struct Employee {
     char email[30];
 };
 
-// display all employees
+
 void displayEmployees(struct Employee emp[], int n) {
     if (n == 0) {
         printf("\nNo employees to display!\n");
@@ -26,7 +26,7 @@ void displayEmployees(struct Employee emp[], int n) {
     }
 }
 
-// search by ID
+
 void searchByID(struct Employee emp[], int n, int id) {
     int found = 0;
     for (int i = 0; i < n; i++) {
@@ -40,7 +40,7 @@ void searchByID(struct Employee emp[], int n, int id) {
     if (!found) printf("\nNo employee found with ID %d\n", id);
 }
 
-// search by Name (show all matches)
+
 void searchByName(struct Employee emp[], int n, char name[]) {
     int found = 0;
     for (int i = 0; i < n; i++) {
@@ -54,7 +54,7 @@ void searchByName(struct Employee emp[], int n, char name[]) {
     if (!found) printf("\nNo employee found with name \"%s\"\n", name);
 }
 
-// search by Email
+
 void searchByEmail(struct Employee emp[], int n, char email[]) {
     int found = 0;
     for (int i = 0; i < n; i++) {
@@ -68,7 +68,7 @@ void searchByEmail(struct Employee emp[], int n, char email[]) {
     if (!found) printf("\nNo employee found with email \"%s\"\n", email);
 }
 
-// sort by ID
+
 void sortByID(struct Employee emp[], int n) {
     struct Employee temp;
     for (int i = 0; i < n - 1; i++) {
@@ -82,7 +82,7 @@ void sortByID(struct Employee emp[], int n) {
     }
 }
 
-// sort by Name
+
 void sortByName(struct Employee emp[], int n) {
     struct Employee temp;
     for (int i = 0; i < n - 1; i++) {
@@ -96,7 +96,7 @@ void sortByName(struct Employee emp[], int n) {
     }
 }
 
-// sort by Email
+
 void sortByEmail(struct Employee emp[], int n) {
     struct Employee temp;
     for (int i = 0; i < n - 1; i++) {
@@ -110,7 +110,7 @@ void sortByEmail(struct Employee emp[], int n) {
     }
 }
 
-// insert new employee
+
 void insertEmployee(struct Employee emp[], int *n) {
     if (*n >= MAX) {
         printf("\nCannot insert more employees. Max limit reached!\n");
@@ -140,7 +140,7 @@ void insertEmployee(struct Employee emp[], int *n) {
     printf("\nEmployee added successfully!\n");
 }
 
-// delete employee by ID
+
 void deleteEmployee(struct Employee emp[], int *n, int id) {
     int found = 0;
     for (int i = 0; i < *n; i++) {
@@ -294,6 +294,7 @@ int main() {
 
     return 0;
 }
+
 
 
 
